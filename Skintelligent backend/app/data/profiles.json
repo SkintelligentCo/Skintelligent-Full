@@ -1,0 +1,37 @@
+[
+  {
+    "profile_id": 201,
+    "user_id": 101,
+    "skin_type": "oily",
+    "skin_tone": "medium tan",
+    "skin_concerns": ["acne", "dark spots", "large pores"],
+    "skin_sensitivity": "high",
+    "eye_color": "brown",
+    "hair_color": "black",
+    "acne_prone": true,
+    "fragrance_allergy": true,
+    "ingredient_preferences": ["niacinamide", "salicylic acid"],
+    "ingredient_avoid": ["fragrance", "alcohol"],
+    "preferred_product_types": ["cleanser", "serum", "moisturizer"],
+    "budget_range": "mid",
+    "routine_level": "basic"
+  },
+  {
+    "profile_id": 202,
+    "user_id": 102,
+    "skin_type": "dry",
+    "skin_tone": "light medium",
+    "skin_concerns": ["dryness", "redness", "dullness"],
+    "skin_sensitivity": "very high",
+    "eye_color": "green",
+    "hair_color": "brown",
+    "acne_prone": false,
+    "fragrance_allergy": true,
+    "ingredient_preferences": ["hyaluronic acid", "ceramides", "centella asiatica"],
+    "ingredient_avoid": ["fragrance", "retinol"],
+    "preferred_product_types": ["cleanser", "moisturizer", "serum"],
+    "budget_range": "high",
+    "routine_level": "intermediate"
+  }
+]
+

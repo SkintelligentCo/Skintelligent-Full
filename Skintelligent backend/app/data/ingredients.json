@@ -1,0 +1,63 @@
+[
+  {
+    "ingredient_id": 1,
+    "name": "niacinamide",
+    "benefits": ["oil control", "brightening", "barrier support"],
+    "caution_flags": []
+  },
+  {
+    "ingredient_id": 2,
+    "name": "salicylic acid",
+    "benefits": ["acne care", "pore clearing", "oil control"],
+    "caution_flags": ["may irritate very sensitive skin"]
+  },
+  {
+    "ingredient_id": 3,
+    "name": "hyaluronic acid",
+    "benefits": ["hydration", "plumping"],
+    "caution_flags": []
+  },
+  {
+    "ingredient_id": 4,
+    "name": "ceramides",
+    "benefits": ["barrier repair", "hydration"],
+    "caution_flags": []
+  },
+  {
+    "ingredient_id": 5,
+    "name": "vitamin c",
+    "benefits": ["brightening", "dark spot care"],
+    "caution_flags": ["may sting very reactive skin"]
+  },
+  {
+    "ingredient_id": 6,
+    "name": "retinol",
+    "benefits": ["texture smoothing", "fine line support"],
+    "caution_flags": ["higher irritation risk"]
+  },
+  {
+    "ingredient_id": 7,
+    "name": "centella asiatica",
+    "benefits": ["soothing", "redness relief"],
+    "caution_flags": []
+  },
+  {
+    "ingredient_id": 8,
+    "name": "tranexamic acid",
+    "benefits": ["dark spot care", "post-acne marks"],
+    "caution_flags": []
+  },
+  {
+    "ingredient_id": 9,
+    "name": "azelaic acid",
+    "benefits": ["acne care", "redness relief", "dark spot care"],
+    "caution_flags": []
+  },
+  {
+    "ingredient_id": 10,
+    "name": "fragrance",
+    "benefits": [],
+    "caution_flags": ["allergen", "may irritate sensitive skin"]
+  }
+]
+

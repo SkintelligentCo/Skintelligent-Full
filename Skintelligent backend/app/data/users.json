@@ -1,0 +1,23 @@
+[
+  {
+    "user_id": 101,
+    "name": "Maya Chen",
+    "email": "maya@example.com",
+    "password_hash": "pbkdf2_sha256$26b323c90d7b683aab9b6a75cc596799$250c925225fd0ee16576656eb9f4e194a7356cc3d352565f5ce075d0a3c1a98a",
+    "age_range": "25-34",
+    "gender": "female",
+    "created_at": "2026-04-08T10:00:00Z",
+    "updated_at": "2026-04-08T10:00:00Z"
+  },
+  {
+    "user_id": 102,
+    "name": "Jordan Rivers",
+    "email": "jordan@example.com",
+    "password_hash": "pbkdf2_sha256$6112089942aed79bf0210c635c5bccc3$9f6bc59e0f806357bf25411e687ed3f532fa492a286dbd47846a48df36793404",
+    "age_range": "35-44",
+    "gender": "nonbinary",
+    "created_at": "2026-04-08T10:00:00Z",
+    "updated_at": "2026-04-08T10:00:00Z"
+  }
+]
+

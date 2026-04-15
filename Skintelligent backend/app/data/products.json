@@ -1,0 +1,237 @@
+[
+  {
+    "product_id": 501,
+    "product_name": "Niacinamide Balance Serum",
+    "brand": "DermaSync",
+    "category": "serum",
+    "price": 28.0,
+    "description": "Oil-balancing serum built for acne-prone and post-blemish care.",
+    "skin_types": ["oily", "combination", "normal"],
+    "skin_concerns": ["acne", "dark spots", "large pores", "oiliness"],
+    "ingredients": ["niacinamide", "salicylic acid", "zinc pca"],
+    "free_from": ["fragrance", "alcohol"],
+    "tags": ["oil control", "daily use"],
+    "irritation_risk": 0.18,
+    "popularity_score": 0.89,
+    "worth_the_hype_score": 0.91,
+    "worth_the_hype_label": "Consistently Loved",
+    "review_sentiment_by_skin_type": {
+      "oily": 0.92,
+      "combination": 0.88,
+      "normal": 0.81,
+      "dry": 0.72,
+      "sensitive": 0.76
+    },
+    "concern_sentiment": {
+      "acne": 0.93,
+      "dark spots": 0.84,
+      "large pores": 0.91,
+      "oiliness": 0.89
+    }
+  },
+  {
+    "product_id": 502,
+    "product_name": "Barrier Repair Moisturizer",
+    "brand": "LumaSkin",
+    "category": "moisturizer",
+    "price": 34.0,
+    "description": "Ceramide-rich moisturizer that prioritizes barrier recovery and calm hydration.",
+    "skin_types": ["dry", "sensitive", "normal", "combination"],
+    "skin_concerns": ["dryness", "redness", "sensitive skin", "texture"],
+    "ingredients": ["ceramides", "hyaluronic acid", "centella asiatica", "glycerin"],
+    "free_from": ["fragrance", "alcohol"],
+    "tags": ["barrier support", "soothing"],
+    "irritation_risk": 0.08,
+    "popularity_score": 0.86,
+    "worth_the_hype_score": 0.88,
+    "worth_the_hype_label": "Worth It",
+    "review_sentiment_by_skin_type": {
+      "dry": 0.93,
+      "sensitive": 0.94,
+      "normal": 0.85,
+      "combination": 0.82,
+      "oily": 0.7
+    },
+    "concern_sentiment": {
+      "dryness": 0.95,
+      "redness": 0.92,
+      "sensitive skin": 0.94,
+      "texture": 0.79
+    }
+  },
+  {
+    "product_id": 503,
+    "product_name": "Brightening C Gel Cream",
+    "brand": "Halo Theory",
+    "category": "moisturizer",
+    "price": 42.0,
+    "description": "Lightweight gel cream for dullness and uneven tone with a fast-absorbing finish.",
+    "skin_types": ["normal", "combination", "oily"],
+    "skin_concerns": ["dullness", "uneven skin tone", "dark spots"],
+    "ingredients": ["vitamin c", "niacinamide", "licorice root"],
+    "free_from": ["fragrance"],
+    "tags": ["brightening"],
+    "irritation_risk": 0.22,
+    "popularity_score": 0.84,
+    "worth_the_hype_score": 0.82,
+    "worth_the_hype_label": "Worth It",
+    "review_sentiment_by_skin_type": {
+      "normal": 0.86,
+      "combination": 0.84,
+      "oily": 0.82,
+      "dry": 0.74,
+      "sensitive": 0.68
+    },
+    "concern_sentiment": {
+      "dullness": 0.87,
+      "uneven skin tone": 0.85,
+      "dark spots": 0.83
+    }
+  },
+  {
+    "product_id": 504,
+    "product_name": "Gentle Jelly Cleanser",
+    "brand": "Mellow Lab",
+    "category": "cleanser",
+    "price": 18.0,
+    "description": "Non-stripping cleanser for daily use across reactive and breakout-prone skin.",
+    "skin_types": ["dry", "sensitive", "normal", "combination", "oily"],
+    "skin_concerns": ["sensitive skin", "redness", "acne"],
+    "ingredients": ["glycerin", "centella asiatica", "green tea"],
+    "free_from": ["fragrance", "alcohol"],
+    "tags": ["gentle", "daily use"],
+    "irritation_risk": 0.05,
+    "popularity_score": 0.79,
+    "worth_the_hype_score": 0.8,
+    "worth_the_hype_label": "Worth It",
+    "review_sentiment_by_skin_type": {
+      "sensitive": 0.93,
+      "dry": 0.84,
+      "normal": 0.82,
+      "combination": 0.85,
+      "oily": 0.8
+    },
+    "concern_sentiment": {
+      "sensitive skin": 0.93,
+      "redness": 0.88,
+      "acne": 0.78
+    }
+  },
+  {
+    "product_id": 505,
+    "product_name": "Clarifying BHA Cleanser",
+    "brand": "Pore Form",
+    "category": "cleanser",
+    "price": 22.0,
+    "description": "Salicylic cleanser for persistent congestion, shine, and visible pores.",
+    "skin_types": ["oily", "combination"],
+    "skin_concerns": ["acne", "oiliness", "large pores"],
+    "ingredients": ["salicylic acid", "niacinamide", "tea tree"],
+    "free_from": [],
+    "tags": ["oil control"],
+    "irritation_risk": 0.35,
+    "popularity_score": 0.83,
+    "worth_the_hype_score": 0.86,
+    "worth_the_hype_label": "Worth It",
+    "review_sentiment_by_skin_type": {
+      "oily": 0.9,
+      "combination": 0.85,
+      "normal": 0.71,
+      "dry": 0.58,
+      "sensitive": 0.55
+    },
+    "concern_sentiment": {
+      "acne": 0.9,
+      "oiliness": 0.89,
+      "large pores": 0.87
+    }
+  },
+  {
+    "product_id": 506,
+    "product_name": "Overnight Retinol Renewal",
+    "brand": "Night Shift",
+    "category": "treatment",
+    "price": 58.0,
+    "description": "High-impact retinol treatment aimed at texture and early signs of aging.",
+    "skin_types": ["normal", "combination", "oily"],
+    "skin_concerns": ["fine lines / wrinkles", "texture", "dark spots"],
+    "ingredients": ["retinol", "peptides", "niacinamide"],
+    "free_from": ["fragrance"],
+    "tags": ["active heavy"],
+    "irritation_risk": 0.62,
+    "popularity_score": 0.81,
+    "worth_the_hype_score": 0.84,
+    "worth_the_hype_label": "Mixed Reviews",
+    "review_sentiment_by_skin_type": {
+      "normal": 0.81,
+      "combination": 0.79,
+      "oily": 0.78,
+      "dry": 0.61,
+      "sensitive": 0.48
+    },
+    "concern_sentiment": {
+      "fine lines / wrinkles": 0.88,
+      "texture": 0.83,
+      "dark spots": 0.76
+    }
+  },
+  {
+    "product_id": 507,
+    "product_name": "Cloud Dew Essence",
+    "brand": "Serein",
+    "category": "serum",
+    "price": 48.0,
+    "description": "Hydrating essence-serum hybrid for dull and dehydrated skin, with a sensorial finish.",
+    "skin_types": ["dry", "normal", "sensitive"],
+    "skin_concerns": ["dryness", "dullness", "uneven skin tone"],
+    "ingredients": ["hyaluronic acid", "peptides", "ferments", "fragrance"],
+    "free_from": [],
+    "tags": ["hydrating"],
+    "irritation_risk": 0.31,
+    "popularity_score": 0.77,
+    "worth_the_hype_score": 0.74,
+    "worth_the_hype_label": "Mixed Reviews",
+    "review_sentiment_by_skin_type": {
+      "dry": 0.82,
+      "normal": 0.79,
+      "sensitive": 0.62,
+      "combination": 0.72,
+      "oily": 0.64
+    },
+    "concern_sentiment": {
+      "dryness": 0.84,
+      "dullness": 0.8,
+      "uneven skin tone": 0.72
+    }
+  },
+  {
+    "product_id": 508,
+    "product_name": "Spot Fade Tranexamic Serum",
+    "brand": "Even Theory",
+    "category": "serum",
+    "price": 39.0,
+    "description": "Pigment-correcting serum for post-acne marks and lingering discoloration.",
+    "skin_types": ["oily", "combination", "normal", "sensitive"],
+    "skin_concerns": ["dark spots", "acne scars", "uneven skin tone"],
+    "ingredients": ["tranexamic acid", "niacinamide", "azelaic acid"],
+    "free_from": ["fragrance", "alcohol"],
+    "tags": ["brightening", "post-acne care"],
+    "irritation_risk": 0.16,
+    "popularity_score": 0.87,
+    "worth_the_hype_score": 0.9,
+    "worth_the_hype_label": "Consistently Loved",
+    "review_sentiment_by_skin_type": {
+      "oily": 0.89,
+      "combination": 0.88,
+      "normal": 0.85,
+      "sensitive": 0.83,
+      "dry": 0.76
+    },
+    "concern_sentiment": {
+      "dark spots": 0.91,
+      "acne scars": 0.93,
+      "uneven skin tone": 0.86
+    }
+  }
+]
+

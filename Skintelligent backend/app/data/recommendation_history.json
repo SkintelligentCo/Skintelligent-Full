@@ -1,0 +1,23 @@
+[
+  {
+    "rec_id": 401,
+    "user_id": 101,
+    "product_id": 505,
+    "recommendation_score": 0.842,
+    "reason_codes": [
+      "Matches oily skin",
+      "Targets acne, large pores",
+      "Contains preferred ingredient: niacinamide, salicylic acid"
+    ],
+    "warnings": [],
+    "score_breakdown": {
+      "ingredient_match": 0.93,
+      "skin_type_match": 0.86,
+      "review_sentiment": 0.895,
+      "popularity": 0.83,
+      "worth_the_hype": 0.86
+    },
+    "date_recommended": "2026-04-07T10:00:00Z"
+  }
+]
+
